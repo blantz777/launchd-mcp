@@ -13,7 +13,8 @@ in a file of yours. No tool takes a plist path, a command, or a label that is no
 
 Java 17 or later must be on the Mac (`java -version`).
 
-1. Build the jar (`./gradlew shadowJar`, then `build/libs/launchd-mcp-<version>.jar`).
+1. Get `launchd-mcp.jar` from the [releases page](https://github.com/blantz777/launchd-mcp/releases),
+   or build it (`./gradlew shadowJar`, then `build/libs/launchd-mcp-<version>.jar`).
 
 2. Write the services file, `~/.config/launchd-mcp/services.conf`, and keep it yours alone:
 
