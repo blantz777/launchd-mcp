@@ -1,0 +1,10 @@
+launchd-mcp
+Copyright 2026 Brian Lantz
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It works with launchd and launchctl, which are part of macOS and are not
+included. It is not a product of Apple Inc.
+
+The single runnable jar also contains the MCP Java SDK and the libraries it
+needs, unchanged, each under its own licence.
