@@ -1,6 +1,8 @@
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 # launchd-mcp
 
+![launchd-mcp: launchd_services, launchd_service, launchd_logs, launchd_restart](docs/banner.svg)
+
 An MCP server for launchd services on a Mac (cluster-build#83): an assistant sees the state of
 the services you list, reads their logs and, only where you allow it, restarts one and waits
 until it is back. It is one jar, started by an MCP client on stdin and stdout (over ssh for
